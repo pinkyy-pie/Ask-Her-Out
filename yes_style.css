@@ -3,14 +3,14 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: rgb(189, 225, 122);
+    background-color: rgb(252, 114, 105);
 }
 
 .header_text {
-    font-family: 'Nunito';
+    font-family: "Emilys Candy", serif;
     font-size: 50px;
     font-weight: bold;
-    color: white;
+    color: rgb(202, 74, 74);
     text-align: center;
     margin-top: 20px;
     margin-bottom: 0px;
